@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #000000;
+    background-color: #ffffff;
+    margin: 1.5em 2.5em;
+}
+
+h1 {
+    font-size: 1.6em;
+    color: teal;
+    margin: 0 0 0.6em;
+}
+
+p {
+    margin: 0.8em 0;
+}
+
+label {
+    float: left;
+    width: 7em;
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+.pad_top {
+    padding-top: 0.25em;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 15em;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+    padding: 3px 5px;
+    font-size: 14px;
+    border: 1px solid #767676;
+}
+
+span {
+    display: inline-block;
+    margin-left: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+br {
+    clear: both;
+}
+
+.margin_left {
+    margin-left: 0.5em;
+}
+
+input[type="submit"] {
+    background-color: #efefef;
+    color: #000000;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    padding: 3px 10px;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #e5e5e5;
+}
